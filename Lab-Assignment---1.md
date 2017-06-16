@@ -51,9 +51,9 @@ The web page was designed using the below features of HTML:
 * Lists – ordered and unordered.
 * A good count of div and span elements.
 * Block and inline elements- a, img, span, p, h1, h2, h3, h4,div, hr, b, dl
-* The screenshots were taken at appropriate steps and included in the html page, which on selection will be opened in another tab (implemented using target="_blank")
+* The screenshots were taken at appropriate steps and included in the html page, which on selection will be open the image from documentation folder in another tab (implemented using target="_blank")
 
 Please find the corresponding HTML file at "https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab1/Source/index.html"
 
-4. Created and uploaded a video on youtube, which further was included in the html page.
+4. Created and uploaded a video on youtube, which further was included in the html page as shown in the above screenshots.
 Also here is the link for the youtube video - https://www.youtube.com/watch?v=aGB9ihXO4bQ
