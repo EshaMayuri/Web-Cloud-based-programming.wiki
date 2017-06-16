@@ -35,6 +35,8 @@ https://github.com/EshaMayuri/Web-Cloud-based-programming/tree/master/Lab1/Sourc
 
 3. Created a index.html file that has clear description on the steps followed and also alternative approaches that can be taken in order to work with the repository. Below are the screenshots of the web page.
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab1/Documentation/wiki-1.png)
+Also on selection of underlined data the control will be taken to coressponding section of the page. 
+For example on selection of "Setting up git account" the control will be taken to Div element of "Setting up Git Account" details(As shown in below diagram). This is implemented using 'div id'.
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab1/Documentation/wiki-2.png)
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab1/Documentation/wiki-3.png)
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab1/Documentation/wiki-4.png)
