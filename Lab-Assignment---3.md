@@ -42,7 +42,12 @@ Another search example:
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab3/Documentation/9-2ndSearch.png)
 
 I have also provided links on the followers and repo counts, on selection of which I am display list of 5 public repos or 5 followers of the user correspondingly.
+
+Repos details like repo name and the link to the repo is displayed.
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab3/Documentation/8-OnSelectingRepoCount.png)
+
+Follower details like profile picture, name and the link to their page is displayed.
+
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab3/Documentation/10-2ndSearch-followers.png)
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab3/Documentation/11-2ndSearch-repo.png)
 
