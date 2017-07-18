@@ -12,15 +12,16 @@ _**Deadline: 07/20/2017**_
 
 Created an application which will allow two types of login Admin and Student. 
 
-When an Admin logs all the available student details would be displayed. Admin can modify the student details like First name, Last name and Email Id. Admin can also delete student records.
+When an Admin logs in all the available student details would be displayed. Admin can modify the student details like First name, Last name and Email Id. Admin can also create or delete student records.
 
-When a student logs in the details displayed would be First name, Last name, Email Id and Address. Student can just modify their Address details and all the other fields would be read-only.
+When a student logs in the details displayed would be their First name, Last name, Email Id and Address. Student can just modify their Address details and all the other fields would be read-only.
 
 Also created a page for signup.
 
 Below are the screenshots for the same.
 
-Admin:
+Initial start up page 
+
 ![](https://github.com/EshaMayuri/Web-Cloud-based-programming/blob/master/Lab6/Documentation/1-IndexPage.png)
 
 Admin signup
